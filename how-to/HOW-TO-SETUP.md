@@ -19,12 +19,35 @@ https://github.com/ggml-org/llama.cpp/releases
 
 ## Step 2: Download llama.cpp version that suits your Hardware
 
-[Releases](https://github.com/ggml-org/llama.cpp/releases) 
+[Pre-releases](https://github.com/ggml-org/llama.cpp/releases) 
 
 The following links assume that you are using Windows; Arranged from Slowest to Fastest
 [No GPU](https://github.com/ggml-org/llama.cpp/releases/download/b12822/llama-b12822-bin-win-cpu-x64.zip)
 [Any GPU](https://github.com/ggml-org/llama.cpp/releases/download/b12822/llama-b12822-bin-win-vulkan-x64.zip)
 [Nvidia GPU with CUDA](https://github.com/ggml-org/llama.cpp/releases/download/b12822/llama-b12822-bin-win-cuda-13.5-x64.zip)
+
+## Step 2a: Add Aider to a Project
+
+To integrate `aider` into your project, follow these steps:
+
+1. Install `aider` using pip:
+```bash
+pip install aider-chat
+```
+
+2. Create an `.aider.conf.yml` file in your project directory with the following content:
+
+```yaml
+model: "llama.cpp"
+model-settings:
+  model_path: "/path/to/your/model.gguf"
+  # Add other llama.cpp parameters as needed
+```
+
+3. Run `aider` in your project directory:
+```bash
+aider
+```
  
 
 ## Step 3: Install Aider
