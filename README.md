@@ -12,3 +12,7 @@ Additional aid and assistance provided by 'aider', an open-source AI pair progra
 
 ## Files
 - `CONVENTION.md`: Conventions that the AI used will follow; occurs on setup.
+
+## Disclaimer & AI Usage
+- This project uses AI beyond that of local models, such as Claude, ChatGPT, DeepSeek, etc.
+- The usage of these LLMs are for documentation and research.
