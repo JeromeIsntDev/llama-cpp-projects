@@ -1,6 +1,7 @@
 # Setting up llama.cpp with Aider
 
 This guide provides step-by-step instructions for setting up `llama.cpp` and `aider` to work together on your local machine.
+This guide is one of the many ways to setup Llama.cpp, this is just the most straightfoward that I know of.
 
 ## Prerequisites
 
@@ -9,42 +10,41 @@ This guide provides step-by-step instructions for setting up `llama.cpp` and `ai
 - Python 3.8 or later.
 - pip (Python package manager).
 
+
 ## Step 1: Clone the llama.cpp Repository
 
-First, clone the `llama.cpp` repository from GitHub:
+First, go to the `llama.cpp` repository from GitHub and go to Releases:
 
-```bash
-git clone https://github.com/ggerganov/llama.cpp.git
-cd llama.cpp
-```
+https://github.com/ggml-org/llama.cpp/releases 
 
-## Step 2: Build llama.cpp
+## Step 2: Download llama.cpp version that suits your Hardware
 
-Compile `llama.cpp` using the provided build script or by using CMake. For a basic CPU build:
+[Releases](https://github.com/ggml-org/llama.cpp/releases) 
 
-```bash
-cmake -B build
-cmake --build build --config Release
-```
-
-If you have a CUDA-compatible GPU, you can enable CUDA support during the CMake configuration:
-
-```bash
-cmake -B build -DGGML_CUDA=ON
-cmake --build build --config Release
-```
+The following links assume that you are using Windows; Arranged from Slowest to Fastest
+[No GPU](https://github.com/ggml-org/llama.cpp/releases/download/b12822/llama-b12822-bin-win-cpu-x64.zip)
+[Any GPU](https://github.com/ggml-org/llama.cpp/releases/download/b12822/llama-b12822-bin-win-vulkan-x64.zip)
+[Nvidia GPU with CUDA](https://github.com/ggml-org/llama.cpp/releases/download/b12822/llama-b12822-bin-win-cuda-13.5-x64.zip)
+ 
 
 ## Step 3: Install Aider
 
-`aider` is a command-line AI pair programming tool. Install it using pip:
+[aider](https://aider.chat/) is a command-line AI pair programming tool. Install it using pip:
 
-```bash
+```bat
 pip install aider-chat
 ```
 
+If you do not have 'pip' installed, run the following commands:
+```bat
+winget install Python.Python.3.11
+```
+
+
 ## Step 4: Configure Aider to Use llama.cpp
 
-Aider can use `llama.cpp` models by specifying the model path and other parameters. You will need a pre-trained model file (e.g., in GGUF format). If you do not have one, you can download a model from the Hugging Face Hub.
+Aider can use `llama.cpp` models by specifying the model path and other parameters. 
+You will need a pre-trained model file (e.g., in GGUF format). If you do not have one, you can download a model from the Hugging Face Hub.
 
 Create an `.aider.conf.yml` file in your project directory with the following content:
 
@@ -76,3 +76,9 @@ Aider will start an interactive session where you can chat with the LLM and ask 
 - [llama.cpp GitHub Repository](https://github.com/ggerganov/llama.cpp)
 - [Aider Documentation](https://aider.chat)
 - [Hugging Face Model Hub](https://huggingface.co/models)
+
+## Models I recommend:
+- Search models that are 'MoE (Mixture of Experts)' and not 'Dense'
+- [unsloth/Qwen3.6-35B-A3B-UD-Q4_K_XL](https://huggingface.co/unsloth/Qwen3.6-35B-A3B-MTP-GGUF)
+- [unsloth/gpt-oss-20b-GGUF](https://huggingface.co/unsloth/gpt-oss-20b-GGUF)
+- [unsloth/gemma-4-26B-A4B-it-GGUF](https://huggingface.co/unsloth/gemma-4-26B-A4B-it-GGUF)
