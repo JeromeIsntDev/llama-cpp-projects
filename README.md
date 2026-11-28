@@ -1,5 +1,6 @@
 # llama-cpp-projects
 Projects that use the open-source LLM handler 'llama.cpp'.
+Additional aid and assistance provided by 'aider', an open-source AI pair programming tool.
 
 ## Aider Files
 
@@ -8,3 +9,6 @@ Projects that use the open-source LLM handler 'llama.cpp'.
 - `.aider.input.history`: Stores the history of user inputs.
 - `.aider.model.metadata.json`: Holds metadata about the AI model being used.
 - `.aider.model.settings.yml`: Contains settings for the AI model.
+
+## Files
+- `CONVENTION.md`: Conventions that the AI used will follow; occurs on setup.

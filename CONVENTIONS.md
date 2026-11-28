@@ -11,3 +11,5 @@
 \- Do NOT use <think> tags or similar XML blocks.
 
 \- If you are unsure, state that directly without reasoning.
+
+\- Do NOT do any git actions without asking.
