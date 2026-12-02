@@ -116,9 +116,9 @@ ending in **`.gguf`**.
 
 Go to [Hugging Face Model Hub](https://huggingface.co/models) to find LLM models.
 Here are some models I recommend:
-- [unsloth/Qwen3.6-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen3.6-35B-A3B-MTP-GGUF)
-- [unsloth/gpt-oss-20b-GGUF](https://huggingface.co/unsloth/gpt-oss-20b-GGUF)
-- [unsloth/gemma-4-26B-A4B-it-GGUF](https://huggingface.co/unsloth/gemma-4-26B-A4B-it-GGUF)
+- [unsloth/Qwen3.6-35B-A3B-GGUF For Coding](https://huggingface.co/unsloth/Qwen3.6-35B-A3B-MTP-GGUF)
+- [unsloth/gpt-oss-20b-GGUF For General](https://huggingface.co/unsloth/gpt-oss-20b-GGUF)
+- [unsloth/gemma-4-26B-A4B-it-qat-GGUF For General](https://huggingface.co/unsloth/gemma-4-26B-A4B-it-qat-GGUF)
 
 If you prefer to search for your own, I recommend searching for models that are **Mixture of Experts (MoE)**.
 You can usually spot them by a name like `35B-A3B`: the model is big (35B) but only uses a small part (3B)
